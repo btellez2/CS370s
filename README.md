@@ -21,6 +21,3 @@ What are my ethical responsibilities to the end user and the organization?
 
 As a computer scientist, I have a responsibility to develop technology that is secure, reliable, fair, and respectful of user privacy. I must consider the potential consequences of artificial intelligence, including bias, security vulnerabilities, and unintended outcomes. It is also important to maintain transparency, protect sensitive information, and ensure that the technology I develop benefits both the organization and its users.
 
-AI Usage Acknowledgment
-
-ChatGPT was used to assist with organizing and refining this written reflection.
